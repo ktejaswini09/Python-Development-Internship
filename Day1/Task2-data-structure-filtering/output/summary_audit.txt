@@ -1,0 +1,19 @@
+
+DATA STRUCTURE FILTERING - SUMMARY AUDIT
+=========================================
+
+Total JSON Records: 5
+JSON Records Selected: 2
+
+Total CSV Records: 5
+CSV Records Selected: 2
+
+Filtering Condition: Marks >= 80
+
+JSON Selected Students:
+Tejaswini - 85
+Priya - 92
+
+CSV Selected Students:
+Tejaswini - 85
+Priya - 92

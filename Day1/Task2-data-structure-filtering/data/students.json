@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Tejaswini",
+      "department": "CSE",
+      "marks": 85,
+      "city": "Visakhapatnam"
+    },
+    {
+      "id": 2,
+      "name": "Rahul",
+      "department": "ECE",
+      "marks": 72,
+      "city": "Hyderabad"
+    },
+    {
+      "id": 3,
+      "name": "Priya",
+      "department": "CSE",
+      "marks": 92,
+      "city": "Visakhapatnam"
+    },
+    {
+      "id": 4,
+      "name": "Arjun",
+      "department": "IT",
+      "marks": 65,
+      "city": "Vijayawada"
+    },
+    {
+      "id": 5,
+      "name": "Sneha",
+      "department": "CSE",
+      "marks": 78,
+      "city": "Hyderabad"
+    }
+  ]
+}
